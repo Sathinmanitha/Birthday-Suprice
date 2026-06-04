@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#ff91c8" />
+    <title>Birthday Surprise</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="birthday-page">
+      <div class="soft-light light-one"></div>
+      <div class="soft-light light-two"></div>
+      <div class="soft-light light-three"></div>
+
+      <div id="stars-container"></div>
+      <div id="hearts-container"></div>
+      <div id="balloons-container"></div>
+
+      <div id="bird-flight-stage" class="bird-flight-stage" hidden>
+        <div class="cute-bird big-flight-bird">
+          <span class="bird-eye left-eye"></span>
+          <span class="bird-eye right-eye"></span>
+          <span class="bird-beak"></span>
+          <span class="bird-wing-left"></span>
+          <span class="bird-wing-right"></span>
+          <span class="bird-tail"></span>
+          <span class="bird-letter">💌</span>
+        </div>
+      </div>
+
+      <section id="start-screen" class="start-screen">
+        <div class="start-card">
+          <div class="ribbon">Birthday Surprise</div>
+
+          <img
+            src="assets/goma-heart-goma-love.gif"
+            alt="Cute birthday animation"
+            class="main-gif"
+          />
+
+          <p class="small-title">A cute surprise is waiting...</p>
+          <h1>For Someone Very Special 💖</h1>
+          <p class="start-text">I made this little birthday surprise only for you.</p>
+          <button id="start-btn" class="start-btn">Open the Surprise ✨</button>
+        </div>
+      </section>
+
+      <main id="main-content" class="main-content" hidden>
+        <section class="hero-section">
+          <div class="hero-left">
+            <p class="top-text">Today is a magical day</p>
+
+            <h1>
+              Happy Birthday <br />
+              <span id="girlfriend-name-hero">Cutiee...</span> 🎂
+            </h1>
+
+            <p class="hero-message">
+              I hope your birthday is as sweet, beautiful, and amazing as you are.
+            </p>
+
+            <button id="wish-btn" class="wish-btn">Read My Birthday Wish 💌</button>
+          </div>
+
+          <div class="hero-right">
+            <div class="cake-card">
+              <div class="tenor-gif-wrap">
+                <iframe
+                  src="https://tenor.com/embed/25097206"
+                  title="Happy birthday cute sticker"
+                  class="tenor-frame"
+                  allowfullscreen
+                ></iframe>
+              </div>
+
+              <h3>Keep smiling, cutiee. Today is all about you.</h3>
+
+              <p>
+                This adorable little friend came to wish you the happiest birthday 🐱💖
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <section id="wish-section-anchor" class="wish-section-anchor" hidden></section>
+
+        <div id="birthday-popup-overlay" class="birthday-popup-overlay" role="dialog" aria-modal="true" hidden>
+          <div id="wish-popup-card" class="birthday-popup-card no-bird-popup">
+            <button class="popup-close-btn" data-close-popup aria-label="Close birthday popup">×</button>
+
+            <div class="popup-photo-wrap">
+              <img
+                src="assets/photo.jpeg"
+                alt="Cutiee...'s birthday"
+                class="popup-her-photo"
+              />
+              <span class="popup-photo-heart">💖</span>
+            </div>
+
+            <h2>Happy Birthday, <span id="girlfriend-name-popup">Cutiee...</span>! 🎂</h2>
+
+            <p class="popup-love-text">
+              I wish to be along with you through 6 years of love, smiles, memories, and many more beautiful years ahead. You are my sweetest happiness, my favorite person, and the most special girl in my heart.
+            </p>
+
+            <button id="see-gift-btn" class="popup-read-btn">See My Gift 🎁</button>
+          </div>
+
+          <div id="gift-popup-card" class="birthday-popup-card gift-popup-card" hidden>
+            <button class="popup-close-btn" data-close-popup aria-label="Close gift popup">×</button>
+
+            <div class="gift-icon">🎁</div>
+            <h2>My Gift For You</h2>
+
+            <p class="popup-love-text">
+              I cannot give you the whole world, but I promise to give you my love, care, support, loyalty, and a heart that always chooses you every single day.
+            </p>
+
+            <h3>I love you forever, <span id="girlfriend-name-gift">Cutiee...</span> 💖</h3>
+
+            <div class="popup-gift-grid">
+              <div>🌸</div>
+              <div>🐻</div>
+              <div>💝</div>
+              <div>✨</div>
+            </div>
+
+            <p class="signature">With love, <span id="your-name">Sathin</span></p>
+          </div>
+        </div>
+      </main>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

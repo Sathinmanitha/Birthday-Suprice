@@ -1,0 +1,27 @@
+<svg width="800" height="800" viewBox="0 0 800 800" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="800" rx="120" fill="url(#bg)"/>
+  <circle cx="245" cy="250" r="92" fill="#FFD4E8"/>
+  <circle cx="245" cy="220" r="58" fill="#6D123F"/>
+  <circle cx="245" cy="278" r="46" fill="#F6B58F"/>
+  <circle cx="555" cy="250" r="92" fill="#C6ECFF"/>
+  <circle cx="555" cy="220" r="58" fill="#3C5F8F"/>
+  <circle cx="555" cy="278" r="46" fill="#F7BE95"/>
+  <path d="M160 560C178 438 318 398 400 480C482 398 622 438 640 560C657 672 542 712 400 710C258 712 143 672 160 560Z" fill="white" fill-opacity="0.9"/>
+  <path d="M314 462C344 500 370 523 400 546C430 523 456 500 486 462" stroke="#FF2F8D" stroke-width="22" stroke-linecap="round"/>
+  <circle cx="222" cy="284" r="7" fill="#4B1630"/>
+  <circle cx="268" cy="284" r="7" fill="#4B1630"/>
+  <path d="M225 318C242 332 263 332 279 318" stroke="#4B1630" stroke-width="9" stroke-linecap="round"/>
+  <circle cx="532" cy="284" r="7" fill="#21304A"/>
+  <circle cx="578" cy="284" r="7" fill="#21304A"/>
+  <path d="M535 318C552 332 573 332 589 318" stroke="#21304A" stroke-width="9" stroke-linecap="round"/>
+  <path d="M400 185C430 132 507 126 530 190C552 126 632 132 650 194C674 275 573 331 400 438C227 331 126 275 150 194C168 132 248 126 270 190C293 126 370 132 400 185Z" fill="#FF5EA8" fill-opacity="0.92"/>
+  <text x="400" y="625" text-anchor="middle" font-family="Arial, sans-serif" font-size="42" font-weight="800" fill="#7B174B">Add Our Photo Here</text>
+  <text x="400" y="675" text-anchor="middle" font-family="Arial, sans-serif" font-size="26" fill="#7A4561">Replace this image in src/assets</text>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="800" y2="800" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFE4F2"/>
+      <stop offset="0.5" stop-color="#FFF7FB"/>
+      <stop offset="1" stop-color="#C8F0FF"/>
+    </linearGradient>
+  </defs>
+</svg>
